@@ -60,7 +60,7 @@ cask "github", greedy: true
 # App to build and share containerised applications and microservices
 cask "docker-desktop", greedy: true
 # Google Chrome Web browser
-cask "google-chrome", greedy: true
+cask "google-chrome", args: { require_sha: false }, greedy: true
 # Full TeX Live distribution with GUI applications
 cask "mactex", greedy: true
 # LaTeX typesetting for PowerPoint
