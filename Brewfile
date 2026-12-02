@@ -102,8 +102,6 @@ cask "the-unarchiver"
 cask "freefilesync"
 # Server and cloud storage browser
 cask "cyberduck"
-# Write, edit, and chat about your code with AI
-cask "cursor", greedy: true
 # Software for Logitech devices
 cask "logi-options+", args: { appdir: "/Applications" }, greedy: true
 # Tool to flash OS images to SD cards & USB drives
