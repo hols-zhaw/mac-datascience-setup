@@ -114,6 +114,8 @@ cask "quarto", greedy: true
 cask "threema@beta", greedy: true
 # Knowledge base that works on top of a local folder of plain text Markdown files
 cask "obsidian", greedy: true
+# Menu bar toolkit with keep-awake, system monitor and volume mixer
+cask "vorssaint", greedy: true
 
 # Fonts (Homebrew casks)
 cask "font-fira-code"
